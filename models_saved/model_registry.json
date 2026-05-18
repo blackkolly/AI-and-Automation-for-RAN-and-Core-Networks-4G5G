@@ -1,0 +1,31 @@
+{
+  "version": "v1",
+  "trained_at": "2026-05-17T17:41:20.532145",
+  "feature_count": 22,
+  "features": [
+    "rsrp_dbm",
+    "rsrq_db",
+    "sinr_db",
+    "cqi",
+    "prb_utilization_pct",
+    "throughput_dl_mbps",
+    "throughput_ul_mbps",
+    "spectral_efficiency_bps_hz",
+    "handover_success_rate",
+    "radio_retransmission_rate",
+    "latency_ms",
+    "packet_loss_pct",
+    "jitter_ms",
+    "session_setup_delay_ms",
+    "bearer_failure_rate",
+    "signaling_load_msgs_s",
+    "core_cpu_utilization_pct",
+    "call_drop_rate",
+    "voip_mos",
+    "video_buffering_pct",
+    "qoe_score",
+    "sla_violation_rate"
+  ],
+  "iso_trained": true,
+  "rf_trained": true
+}

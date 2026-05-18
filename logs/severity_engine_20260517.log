@@ -1,0 +1,1 @@
+[2026-05-17 17:40:12] [severity_engine             ] [INFO    ] [SEVERITY] Critical fault on Cell_001: type=hardware_fault, score=0.57, critical_kpis=4, service_impact={'VoIP': 'degraded', 'Video': 'healthy', 'QoE': 'degraded', 'SLA': 'degraded'}

@@ -1,0 +1,6 @@
+action_id,cell_id,fault_type,severity,expected_effectiveness,recovery_boost,triggered_at,validated_at,status,pre_action_score,post_action_score,actual_improvement
+emergency_cell_reset,Cell_001,hardware_fault,Critical,0.95,0.45,2026-05-12T13:33:20.178619,,Applied,0.639,0.0,0.0
+emergency_cell_reset,Cell_001,hardware_fault,Critical,0.95,0.45,2026-05-12T14:13:26.113822,,Applied,0.639,0.0,0.0
+traffic_rerouting,Cell_001,backhaul_latency,Major,0.78,0.22,2026-05-12T14:16:27.624088,,Applied,0.6151,0.0,0.0
+emergency_cell_reset,Cell_001,congestion,Critical,0.95,0.45,2026-05-12T14:39:17.504547,,Applied,0.5632,0.0,0.0
+emergency_cell_reset,Cell_001,hardware_fault,Critical,0.95,0.45,2026-05-17T17:40:13.080918,,Applied,0.639,0.0,0.0

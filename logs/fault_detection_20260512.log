@@ -1,0 +1,4 @@
+[2026-05-12 13:33:20] [fault_detection             ] [INFO    ] FAULT DETECTED: FaultEvent(Cell_001 | Degraded | Minor | score=0.639 | hardware_fault)
+[2026-05-12 14:13:25] [fault_detection             ] [INFO    ] FAULT DETECTED: FaultEvent(Cell_001 | Degraded | Minor | score=0.639 | hardware_fault)
+[2026-05-12 14:16:27] [fault_detection             ] [INFO    ] FAULT DETECTED: FaultEvent(Cell_001 | Degraded | Minor | score=0.615 | backhaul_latency)
+[2026-05-12 14:39:17] [fault_detection             ] [INFO    ] FAULT DETECTED: FaultEvent(Cell_001 | Degraded | Minor | score=0.563 | ddos_traffic_spike)
