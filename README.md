@@ -341,15 +341,4 @@ STREAMING_CONFIG["use_kafka"] = True
 5. **Intent-Based Networking**: Natural language → policy → automated enforcement
 6. **O-RAN xApp deployment**: Package the anomaly detector as a Near-RT RIC xApp
 
----
 
-## Citation (for Research Use)
-
-```bibtex
-@software{ai_ran_fault_detection_2024,
-  title     = {AI-Driven Network Fault Detection and Auto-Remediation System for Telecom Networks},
-  year      = {2024},
-  note      = {Aligned with 3GPP TS 28.541, O-RAN WG2, ETSI ZSM},
-  keywords  = {AIOps, O-RAN, SON, 5G, anomaly detection, self-healing}
-}
-```
